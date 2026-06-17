@@ -1,0 +1,42 @@
+{
+  "hooks": {
+    "PreInvocation": [
+      {
+        "name": "warp-prompt-submit",
+        "type": "command",
+        "command": "${extensionPath}/scripts/on-pre-invocation.sh"
+      }
+    ],
+    "PreToolUse": [
+      {
+        "matcher": "*",
+        "hooks": [
+          {
+            "name": "warp-pre-tool-use",
+            "type": "command",
+            "command": "${extensionPath}/scripts/on-pre-tool-use.sh"
+          }
+        ]
+      }
+    ],
+    "PostToolUse": [
+      {
+        "matcher": "*",
+        "hooks": [
+          {
+            "name": "warp-tool-complete",
+            "type": "command",
+            "command": "${extensionPath}/scripts/on-post-tool-use.sh"
+          }
+        ]
+      }
+    ],
+    "Stop": [
+      {
+        "name": "warp-stop",
+        "type": "command",
+        "command": "${extensionPath}/scripts/on-stop.sh"
+      }
+    ]
+  }
+}
