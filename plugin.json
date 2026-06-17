@@ -1,0 +1,16 @@
+{
+  "id": "antigravity-warp",
+  "name": "antigravity-warp",
+  "version": "1.0.0",
+  "description": "Warp terminal integration for Antigravity CLI - native notifications and session status",
+  "author": {
+    "name": "Warp"
+  },
+  "publisher": "warpdotdev",
+  "keywords": [
+    "warp",
+    "antigravity",
+    "agy",
+    "notifications"
+  ]
+}
